@@ -3,6 +3,7 @@
     "description": "Common interfaces and classes of API request",
     "keywords": ["api", "request"],
     "license": "MIT",
+    "abandoned": true,
     "authors": [
         {
             "name": "Yaroslav Sklabinskyi",
